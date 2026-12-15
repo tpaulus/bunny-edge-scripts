@@ -22,6 +22,8 @@
     }
   },
   "remote": {
+    "https://raw.githubusercontent.com/zimme/bunny-edge-scripts/be44bd71f1f82f6883788f9983ebb9c238d25c79/packages/bunny-ddns-edge-script/src/app.js": "aa90e3cae8cb386b1ed7723ab462f122cd839e4ff79d636cc71d379ee3423185",
+    "https://raw.githubusercontent.com/zimme/bunny-edge-scripts/be44bd71f1f82f6883788f9983ebb9c238d25c79/packages/bunny-ddns-edge-script/src/mod.ts": "12fc9659ca1ea0dcf9fecce1b895e2f8fb2d21e343682479200fa3f2ecc267b4",
     "https://raw.githubusercontent.com/zimme/bunny-edge-scripts/cefcba3e7a4d01d610b2261163f3dc587bb3315d/packages/bunny-ddns-edge-script/src/app.js": "6c3fff4fa434cd662a347b91ab5e43bee0d91a56c378ae4fd93089d78de6648e",
     "https://raw.githubusercontent.com/zimme/bunny-edge-scripts/cefcba3e7a4d01d610b2261163f3dc587bb3315d/packages/bunny-ddns-edge-script/src/mod.ts": "3303075e5aff0e8f0553018da5a7257c29b6ff2ab9aece459eaaa0b426bdb18c"
   },
