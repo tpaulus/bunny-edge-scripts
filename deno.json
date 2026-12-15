@@ -1,7 +1,7 @@
 {
   "imports": {
     "@bunny.net/edgescript-sdk": "npm:@bunny.net/edgescript-sdk@0.12.1",
-    "@zimme/bunny-ddns-edge-script": "https://raw.githubusercontent.com/zimme/bunny-edge-scripts/be44bd71f1f82f6883788f9983ebb9c238d25c79/packages/bunny-ddns-edge-script/src/mod.ts"
+    "@zimme/bunny-ddns-edge-script": "https://raw.githubusercontent.com/zimme/bunny-edge-scripts/9ed863666a6a6674bc786bc212861c68069b38d9/packages/bunny-ddns-edge-script/src/mod.ts"
   },
   "tasks": {
     "check": "deno check script.ts",
